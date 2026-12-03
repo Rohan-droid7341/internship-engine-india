@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T01:12:46Z",
-  "duration_seconds": 731.6,
-  "companies_total": 5957,
+  "generated_at": "2026-12-03T01:34:01Z",
+  "duration_seconds": 194.9,
+  "companies_total": 5976,
   "companies_by_source": {
-    "greenhouse": 1282,
+    "greenhouse": 1286,
     "lever": 492,
-    "smartrecruiters": 857,
-    "workable": 258,
-    "ashby": 933,
+    "smartrecruiters": 858,
+    "workable": 259,
+    "ashby": 939,
     "recruitee": 14,
-    "workday": 1691,
+    "workday": 1698,
     "rippling": 199,
     "oracle": 154,
     "amazon": 1,
@@ -22,45 +22,48 @@
     "eightfold": 1,
     "wellfound": 1
   },
-  "quarantined": 845,
-  "fetched_ok": 3984,
-  "fetch_errors": 1128,
+  "quarantined": 1284,
+  "fetched_ok": 3892,
+  "fetch_errors": 800,
   "errors_by_source": {
-    "workday": 998,
-    "lever": 4,
-    "greenhouse": 6,
-    "ashby": 7,
-    "workable": 113
+    "greenhouse": 98,
+    "recruitee": 4,
+    "workday": 508,
+    "lever": 74,
+    "rippling": 9,
+    "ashby": 75,
+    "workable": 1,
+    "indeed": 9,
+    "linkedin": 12,
+    "naukri": 10
   },
-  "fetch_success_rate": 0.779,
-  "roles_matched": 5,
-  "roles_cycle_inferred": 5,
-  "dropped_no_year_in_title": 438,
-  "dropped_offcycle_by_text": 46,
+  "fetch_success_rate": 0.829,
+  "roles_matched": 2,
+  "roles_cycle_inferred": 2,
+  "dropped_no_year_in_title": 441,
+  "dropped_offcycle_by_text": 38,
   "roles_by_source": {
-    "amazon": 1,
-    "oracle": 1,
-    "workday": 3
+    "oracle": 2
   },
   "roles_by_cycle": {
-    "Summer 2027": 5
+    "Summer 2027": 2
   },
   "roles_by_region": {
-    "India": 5
+    "India": 2
   },
   "posted_date_coverage": 1.0,
-  "enriched_this_run": 1,
-  "enrichment_detail_fetches": 1,
+  "enriched_this_run": 0,
+  "enrichment_detail_fetches": 0,
   "purged_this_run": 0,
-  "new_this_run": 1,
-  "open_total": 8,
+  "new_this_run": 0,
+  "open_total": 7,
   "detection_latency": {
     "median_minutes": 774.2,
     "sample_size": 95,
     "window_days": 7
   },
   "posting_lifetime": {
-    "median_days": 2.0,
-    "sample_size": 88
+    "median_days": 2,
+    "sample_size": 89
   }
 }
