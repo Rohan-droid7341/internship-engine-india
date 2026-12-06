@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech internships so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**5 open roles · 1 new this week · 6,013 companies tracked · updated Dec 05, 2026 at 23:48 UTC**
+**5 open roles · 1 new this week · 6,013 companies tracked · updated Dec 06, 2026 at 05:33 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -100,7 +100,7 @@ _66 companies on the [full radar](https://internship-engine-india.vercel.app/#ra
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
-| Honeywell | Intern Bachelors AI | Summer 2027 | 2026-12-05 |
+| Honeywell | Intern Bachelors AI | Summer 2027 | 2026-12-06 |
 | Revvity | Intern - Software Developer | Summer 2027 | 2026-12-05 |
 | Honeywell | Intern Bachelors Software Eng | Summer 2027 | 2026-12-04 |
 | Amazon | Data Scientist I 6M Intern | Summer 2027 | 2026-12-03 |
@@ -136,7 +136,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,013 companies across 18 ATS platforms · 95% fetch success · completed in 160.7s · median detection latency 774 min · real posted dates on 100% of open roles._
+_Engine (last run): 6,013 companies across 18 ATS platforms · 86% fetch success · completed in 150.4s · median detection latency 774 min · real posted dates on 100% of open roles._
 
 ## Platforms Scraped
 
