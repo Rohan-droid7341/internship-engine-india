@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech internships so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**4 open roles · 0 new this week · 6,013 companies tracked · updated Dec 07, 2026 at 05:55 UTC**
+**3 open roles · 0 new this week · 6,013 companies tracked · updated Dec 07, 2026 at 18:26 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -13,16 +13,15 @@ A self-updating engine that tracks tech internships so you don't have to. Instea
 **🔔 New roles in your inbox:** [subscribe by email](https://internship-engine-india.vercel.app/#subscribe) — one email a day, only when new internships actually appeared, one-click unsubscribe.
 ---
 
-## Summer 2027  (4 open)
+## Summer 2027  (3 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Crowe | Data Analytics Developer Intern ~ | Data & ML/AI | — | Noida Uttar Pradesh India | Nov 17, 2026 | [Apply](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Noida-Uttar-Pradesh-India/Data-Analytics-Developer-Intern_R-71047) |
 | Assurant | AI & Data Science Intern ~ | Data & ML/AI | B.Tech/BS | Bengaluru | Nov 11, 2026 | [Apply](https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/Bengaluru/AI---Data-Science-Intern_R-116198) |
 | Thales | Embedded Software Intern ~ | Software | B.Tech/BS | Bangalore | Nov 10, 2026 | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902) |
 | Thales | Software Intern ~ | Software | B.Tech/BS | Bangalore | Nov 10, 2026 | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Software-Intern_R0347867) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (4 of 4)._
+_~ = the title doesn't state a year; bucketed here from its posting date (3 of 3)._
 
 ## Features
 
@@ -95,10 +94,11 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _66 companies on the [full radar](https://internship-engine-india.vercel.app/#radar). **31** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 19 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 17 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Crowe | Data Analytics Developer Intern | Summer 2027 | 2026-12-07 |
 | Honeywell | Intern Bachelors AI | Summer 2027 | 2026-12-06 |
 | Honeywell | Intern Bachelors Software Eng | Summer 2027 | 2026-12-06 |
 | Revvity | Intern - Software Developer | Summer 2027 | 2026-12-05 |
@@ -115,9 +115,6 @@ _66 companies on the [full radar](https://internship-engine-india.vercel.app/#ra
 | CommerceIQ | SDE Intern | Summer 2027 | 2026-11-26 |
 | Honeywell | Intern Bachelors Software Eng | Summer 2027 | 2026-11-26 |
 | Honeywell | Intern Bachelors Software Eng | Summer 2027 | 2026-11-25 |
-| Workato | Intern, Automation Engineer | Summer 2027 | 2026-11-23 |
-| Honeywell | Intern Masters Embedded Eng | Summer 2027 | 2026-11-23 |
-| Zebra Technologies | 2027 (6 Month) Internship - (Bengaluru) Software Engineering | Summer 2027 | 2026-11-23 |
 
 </details>
 
@@ -136,7 +133,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,013 companies across 18 ATS platforms · 95% fetch success · completed in 166.6s · median detection latency 773 min · real posted dates on 100% of open roles._
+_Engine (last run): 6,013 companies across 18 ATS platforms · 92% fetch success · completed in 268.4s · median detection latency 774 min · real posted dates on 100% of open roles._
 
 ## Platforms Scraped
 
