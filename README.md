@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech internships so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**3 open roles · 0 new this week · 6,013 companies tracked · updated Dec 07, 2026 at 18:26 UTC**
+**4 open roles · 1 new this week · 6,016 companies tracked · updated Dec 08, 2026 at 07:09 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -13,15 +13,16 @@ A self-updating engine that tracks tech internships so you don't have to. Instea
 **🔔 New roles in your inbox:** [subscribe by email](https://internship-engine-india.vercel.app/#subscribe) — one email a day, only when new internships actually appeared, one-click unsubscribe.
 ---
 
-## Summer 2027  (3 open)
+## Summer 2027  (4 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Scopely | Intern - QA Engineer - Royal Lounge Casino ~ 🆕 | Software | B.Tech/BS | IN - Bangalore, India | Dec 08, 2026 | [Apply](https://job-boards.greenhouse.io/scopely/jobs/5448997008?gh_jid=5448997008) |
 | Assurant | AI & Data Science Intern ~ | Data & ML/AI | B.Tech/BS | Bengaluru | Nov 11, 2026 | [Apply](https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/Bengaluru/AI---Data-Science-Intern_R-116198) |
 | Thales | Embedded Software Intern ~ | Software | B.Tech/BS | Bangalore | Nov 10, 2026 | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902) |
 | Thales | Software Intern ~ | Software | B.Tech/BS | Bangalore | Nov 10, 2026 | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Software-Intern_R0347867) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (3 of 3)._
+_~ = the title doesn't state a year; bucketed here from its posting date (4 of 4)._
 
 ## Features
 
@@ -133,7 +134,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,013 companies across 18 ATS platforms · 92% fetch success · completed in 268.4s · median detection latency 774 min · real posted dates on 100% of open roles._
+_Engine (last run): 6,016 companies across 18 ATS platforms · 80% fetch success · completed in 683.0s · median detection latency 773 min · real posted dates on 100% of open roles._
 
 ## Platforms Scraped
 
