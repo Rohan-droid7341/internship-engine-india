@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11T09:03:54Z",
-  "duration_seconds": 815.3,
-  "companies_total": 6048,
+  "generated_at": "2026-12-12T02:08:27Z",
+  "duration_seconds": 190.0,
+  "companies_total": 6056,
   "companies_by_source": {
-    "greenhouse": 1304,
+    "greenhouse": 1306,
     "lever": 499,
     "smartrecruiters": 858,
-    "workable": 267,
+    "workable": 268,
     "ashby": 962,
-    "recruitee": 15,
-    "workday": 1710,
+    "recruitee": 16,
+    "workday": 1714,
     "rippling": 201,
     "oracle": 155,
     "amazon": 1,
@@ -22,46 +22,45 @@
     "eightfold": 1,
     "wellfound": 1
   },
-  "quarantined": 719,
-  "fetched_ok": 4120,
-  "fetch_errors": 1209,
+  "quarantined": 1726,
+  "fetched_ok": 4094,
+  "fetch_errors": 236,
   "errors_by_source": {
-    "workday": 1026,
-    "lever": 8,
-    "ashby": 19,
-    "greenhouse": 10,
+    "workday": 220,
+    "lever": 2,
+    "greenhouse": 6,
+    "ashby": 3,
     "rippling": 1,
-    "workable": 145
-  },
-  "fetch_success_rate": 0.773,
-  "roles_matched": 3,
-  "roles_cycle_inferred": 3,
-  "dropped_no_year_in_title": 442,
-  "dropped_offcycle_by_text": 33,
-  "roles_by_source": {
-    "greenhouse": 1,
-    "lever": 1,
+    "workable": 3,
     "oracle": 1
   },
+  "fetch_success_rate": 0.945,
+  "roles_matched": 1,
+  "roles_cycle_inferred": 1,
+  "dropped_no_year_in_title": 442,
+  "dropped_offcycle_by_text": 36,
+  "roles_by_source": {
+    "lever": 1
+  },
   "roles_by_cycle": {
-    "Summer 2027": 3
+    "Summer 2027": 1
   },
   "roles_by_region": {
-    "India": 3
+    "India": 1
   },
   "posted_date_coverage": 1.0,
   "enriched_this_run": 0,
   "enrichment_detail_fetches": 0,
-  "purged_this_run": 0,
+  "purged_this_run": 5,
   "new_this_run": 0,
-  "open_total": 3,
+  "open_total": 1,
   "detection_latency": {
-    "median_minutes": 773.5,
-    "sample_size": 94,
+    "median_minutes": 817.2,
+    "sample_size": 89,
     "window_days": 7
   },
   "posting_lifetime": {
-    "median_days": 3.0,
-    "sample_size": 92
+    "median_days": 3,
+    "sample_size": 89
   }
 }
