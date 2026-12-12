@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech internships so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**1 open roles · 1 new this week · 6,056 companies tracked · updated Dec 12, 2026 at 02:08 UTC**
+**1 open roles · 1 new this week · 6,056 companies tracked · updated Dec 12, 2026 at 17:43 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -17,7 +17,7 @@ A self-updating engine that tracks tech internships so you don't have to. Instea
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| CLO Virtual Fashion | Software Development Engineer – Intern ~ 🆕 | Software | B.Tech/BS | Bengaluru | Dec 09, 2026 | [Apply](https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4) |
+| CLO Virtual Fashion | Software Development Engineer – Intern ~ | Software | B.Tech/BS | Bengaluru | Dec 09, 2026 | [Apply](https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4) |
 
 _~ = the title doesn't state a year; bucketed here from its posting date (1 of 1)._
 
@@ -128,7 +128,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,056 companies across 18 ATS platforms · 94% fetch success · completed in 190.0s · median detection latency 817 min · real posted dates on 100% of open roles._
+_Engine (last run): 6,056 companies across 18 ATS platforms · 84% fetch success · completed in 205.3s · median detection latency 817 min · real posted dates on 100% of open roles._
 
 ## Platforms Scraped
 
