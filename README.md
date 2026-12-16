@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech internships so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**3 open roles · 3 new this week · 6,069 companies tracked · updated Dec 15, 2026 at 15:18 UTC**
+**2 open roles · 2 new this week · 6,077 companies tracked · updated Dec 16, 2026 at 08:25 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -13,15 +13,14 @@ A self-updating engine that tracks tech internships so you don't have to. Instea
 **🔔 New roles in your inbox:** [subscribe by email](https://internship-engine-india.vercel.app/#subscribe) — one email a day, only when new internships actually appeared, one-click unsubscribe.
 ---
 
-## Summer 2027  (3 open)
+## Summer 2027  (2 open)
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Honeywell | Intern Bachelors Cyber Sec ~ 🆕 | Other | ~₹30k–45k/mo (9–14 LPA)<br>B.Tech/BS | Bengaluru, Karnataka, India | Dec 15, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163962) |
 | Amazon | Data Center Security Intern, Data Center Security ~ 🆕 | Data & ML/AI | ~₹80k–1.1L/mo (28–44 LPA)<br>B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
 | CLO Virtual Fashion | Software Development Engineer – Intern ~ | Software | B.Tech/BS | Bengaluru | Dec 09, 2026 | [Apply](https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (3 of 3)._
+_~ = the title doesn't state a year; bucketed here from its posting date (2 of 2)._
 
 ## Features
 
@@ -98,6 +97,7 @@ _66 companies on the [full radar](https://internship-engine-india.vercel.app/#ra
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Honeywell | Intern Bachelors Cyber Sec | Summer 2027 | 2026-12-16 |
 | Scopely | Intern - QA Engineer - Royal Lounge Casino | Summer 2027 | 2026-12-12 |
 | Honeywell | Intern Bachelors Embedded Eng | Summer 2027 | 2026-12-12 |
 | Assurant | AI & Data Science Intern | Summer 2027 | 2026-12-11 |
@@ -110,7 +110,6 @@ _66 companies on the [full radar](https://internship-engine-india.vercel.app/#ra
 | Honeywell | Intern Bachelors Software Eng | Summer 2027 | 2026-12-04 |
 | Amazon | Data Scientist I 6M Intern | Summer 2027 | 2026-12-03 |
 | Parexel | Intern Clinical Data Engineer | Summer 2027 | 2026-12-03 |
-| Honeywell | Intern Bachelors AI | Summer 2027 | 2026-12-02 |
 
 </details>
 
@@ -129,7 +128,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,069 companies across 18 ATS platforms · 93% fetch success · completed in 238.7s · median detection latency 843 min · real posted dates on 100% of open roles._
+_Engine (last run): 6,077 companies across 18 ATS platforms · 83% fetch success · completed in 338.8s · median detection latency 843 min · real posted dates on 100% of open roles._
 
 ## Platforms Scraped
 
