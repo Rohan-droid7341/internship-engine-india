@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech internships so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**1 open roles · 1 new this week · 6,081 companies tracked · updated Dec 17, 2026 at 09:14 UTC**
+**1 open roles · 1 new this week · 6,099 companies tracked · updated Dec 17, 2026 at 17:37 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -17,7 +17,7 @@ A self-updating engine that tracks tech internships so you don't have to. Instea
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Amazon | Data Center Security Intern, Data Center Security ~ 🆕 | Data & ML/AI | ~₹80k–1.1L/mo (28–44 LPA)<br>B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
+| Amazon | Data Center Security Intern, Data Center Security ~ | Data & ML/AI | ~₹80k–1.1L/mo (28–44 LPA)<br>B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
 
 _~ = the title doesn't state a year; bucketed here from its posting date (1 of 1)._
 
@@ -126,7 +126,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,081 companies across 18 ATS platforms · 94% fetch success · completed in 134.8s · median detection latency 851 min · real posted dates on 100% of open roles._
+_Engine (last run): 6,099 companies across 18 ATS platforms · 95% fetch success · completed in 198.2s · median detection latency 851 min · real posted dates on 100% of open roles._
 
 ## Platforms Scraped
 
