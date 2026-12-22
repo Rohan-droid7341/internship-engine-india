@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T13:27:04Z",
-  "duration_seconds": 264.8,
-  "companies_total": 6123,
+  "generated_at": "2026-12-22T20:46:43Z",
+  "duration_seconds": 403.6,
+  "companies_total": 6132,
   "companies_by_source": {
-    "greenhouse": 1312,
-    "lever": 500,
-    "smartrecruiters": 861,
-    "workable": 274,
+    "greenhouse": 1315,
+    "lever": 502,
+    "smartrecruiters": 862,
+    "workable": 275,
     "ashby": 981,
     "recruitee": 17,
-    "workday": 1731,
+    "workday": 1733,
     "rippling": 212,
     "oracle": 155,
     "amazon": 1,
@@ -22,26 +22,20 @@
     "eightfold": 1,
     "wellfound": 1
   },
-  "quarantined": 1302,
-  "fetched_ok": 4140,
-  "fetch_errors": 681,
+  "quarantined": 1897,
+  "fetched_ok": 3975,
+  "fetch_errors": 260,
   "errors_by_source": {
-    "greenhouse": 100,
-    "recruitee": 4,
-    "workday": 368,
-    "lever": 73,
-    "rippling": 9,
-    "ashby": 78,
-    "workable": 18,
-    "indeed": 9,
-    "linkedin": 12,
-    "naukri": 10
+    "workable": 105,
+    "workday": 151,
+    "greenhouse": 2,
+    "ashby": 2
   },
-  "fetch_success_rate": 0.859,
+  "fetch_success_rate": 0.939,
   "roles_matched": 1,
   "roles_cycle_inferred": 1,
-  "dropped_no_year_in_title": 420,
-  "dropped_offcycle_by_text": 24,
+  "dropped_no_year_in_title": 404,
+  "dropped_offcycle_by_text": 22,
   "roles_by_source": {
     "amazon": 1
   },
@@ -58,12 +52,12 @@
   "new_this_run": 0,
   "open_total": 1,
   "detection_latency": {
-    "median_minutes": 880.7,
-    "sample_size": 67,
+    "median_minutes": 906.7,
+    "sample_size": 65,
     "window_days": 7
   },
   "posting_lifetime": {
     "median_days": 7,
-    "sample_size": 67
+    "sample_size": 65
   }
 }
