@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech internships so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**2 open roles · 1 new this week · 6,132 companies tracked · updated Dec 23, 2026 at 09:32 UTC**
+**2 open roles · 1 new this week · 6,141 companies tracked · updated Dec 23, 2026 at 18:37 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -17,7 +17,7 @@ A self-updating engine that tracks tech internships so you don't have to. Instea
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Honeywell | Intern Masters Embedded Eng ~ 🆕 | Software | ~₹30k–45k/mo (9–14 LPA)<br>B.Tech/BS | Bengaluru, Karnataka, India | Dec 23, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163128) |
+| Honeywell | Intern Bachelors AI ~ 🆕 | Data & ML/AI | ~₹30k–45k/mo (9–14 LPA) | Pune, Maharashtra, India | Dec 23, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588) |
 | Amazon | Data Center Security Intern, Data Center Security ~ | Data & ML/AI | ~₹80k–1.1L/mo (28–44 LPA)<br>B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
 
 _~ = the title doesn't state a year; bucketed here from its posting date (2 of 2)._
@@ -93,10 +93,11 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _66 companies on the [full radar](https://internship-engine-india.vercel.app/#radar). **31** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 7 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 8 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Honeywell | Intern Masters Embedded Eng | Summer 2027 | 2026-12-23 |
 | CLO Virtual Fashion | Software Development Engineer – Intern | Summer 2027 | 2026-12-16 |
 | Honeywell | Intern Bachelors Cyber Sec | Summer 2027 | 2026-12-16 |
 | Scopely | Intern - QA Engineer - Royal Lounge Casino | Summer 2027 | 2026-12-12 |
@@ -122,7 +123,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,132 companies across 18 ATS platforms · 94% fetch success · completed in 186.4s · median detection latency 907 min · real posted dates on 100% of open roles._
+_Engine (last run): 6,141 companies across 18 ATS platforms · 96% fetch success · completed in 113.7s · median detection latency 912 min · real posted dates on 100% of open roles._
 
 ## Platforms Scraped
 
