@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech internships so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**1 open roles · 0 new this week · 6,146 companies tracked · updated Dec 25, 2026 at 01:04 UTC**
+**1 open roles · 0 new this week · 6,146 companies tracked · updated Dec 25, 2026 at 09:51 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -92,7 +92,7 @@ Stop refreshing career pages. Every date here is **real or verified** — no thi
 _66 companies on the [full radar](https://internship-engine-india.vercel.app/#radar). **31** dated from our own live observations 🎯 (this grows every cycle). "~Aug" = hand-verified typical month, not a promise of the day; "rolling" = posts year-round; "waiting" = not seen in our tracked feeds yet, not a guarantee it isn't out somewhere else._
 
 <details>
-<summary><strong>Recently closed</strong> — 7 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 6 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
@@ -102,7 +102,6 @@ _66 companies on the [full radar](https://internship-engine-india.vercel.app/#ra
 | Honeywell | Intern Bachelors Cyber Sec | Summer 2027 | 2026-12-16 |
 | Scopely | Intern - QA Engineer - Royal Lounge Casino | Summer 2027 | 2026-12-12 |
 | Honeywell | Intern Bachelors Embedded Eng | Summer 2027 | 2026-12-12 |
-| Assurant | AI & Data Science Intern | Summer 2027 | 2026-12-11 |
 
 </details>
 
@@ -121,7 +120,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,146 companies across 18 ATS platforms · 94% fetch success · completed in 150.6s · median detection latency 912 min · real posted dates on 100% of open roles._
+_Engine (last run): 6,146 companies across 18 ATS platforms · 96% fetch success · completed in 122.0s · median detection latency 912 min · real posted dates on 100% of open roles._
 
 ## Platforms Scraped
 
