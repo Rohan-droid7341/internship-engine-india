@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech internships so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**2 open roles · 1 new this week · 6,225 companies tracked · updated Jan 01, 2027 at 05:13 UTC**
+**2 open roles · 1 new this week · 6,225 companies tracked · updated Jan 01, 2027 at 14:27 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -17,7 +17,7 @@ A self-updating engine that tracks tech internships so you don't have to. Instea
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
-| PayPal | Cyber Security Engineer – Intern ~ 🆕 | Software | — | Bangalore, Karnataka, India | Dec 30, 2026 | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) |
+| PayPal | Cyber Security Engineer – Intern ~ | Software | — | Bangalore, Karnataka, India | Dec 30, 2026 | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) |
 | Amazon | Data Center Security Intern, Data Center Security ~ | Data & ML/AI | ~₹80k–1.1L/mo (28–44 LPA)<br>B.Tech/BS | Mumbai, Maharashtra, India | Dec 14, 2026 | [Apply](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) |
 
 _~ = the title doesn't state a year; bucketed here from its posting date (2 of 2)._
@@ -117,7 +117,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 6,225 companies across 18 ATS platforms · 84% fetch success · completed in 532.0s · median detection latency 919 min · real posted dates on 100% of open roles._
+_Engine (last run): 6,225 companies across 18 ATS platforms · 94% fetch success · completed in 140.0s · median detection latency 919 min · real posted dates on 100% of open roles._
 
 ## Platforms Scraped
 
